@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "br_firma";
+  src: url("/fonts/br_firma_regular.woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "br_firma";
+  src: url("/fonts/br_firma_medium.woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "br_firma";
+  src: url("/fonts/br_firma_semibold.woff2");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "br_firma";
+  src: url("/fonts/br_firma_bold.woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+
+* {
+  font-family: "br_firma", sans-serif;
+}
